@@ -34,9 +34,9 @@
 
 ## 📊 GitHub 动态
 
-![puxuekai 的 GitHub 统计](https://github-readme-stats.vercel.app/api?username=puxuekai&show_icons=true&theme=tokyonight&hide_border=true)
+![连续提交](https://streak-stats.demolab.com/?user=puxuekai&theme=tokyonight&hide_border=true)
 
-![常用语言](https://github-readme-stats.vercel.app/api/top-langs/?username=puxuekai&layout=compact&theme=tokyonight&hide_border=true)
+![贡献活动图](https://github-readme-activity-graph.vercel.app/graph?username=puxuekai&theme=tokyo-night&hide_border=true)
 
 ---
 
