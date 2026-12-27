@@ -36,7 +36,7 @@
 
 ![连续提交](https://streak-stats.demolab.com/?user=puxuekai&theme=tokyonight&hide_border=true)
 
-![贡献活动图](https://github-readme-activity-graph.vercel.app/graph?username=puxuekai&theme=tokyo-night&hide_border=true)
+![Followers](https://img.shields.io/github/followers/puxuekai?style=flat-square&label=Followers&color=blueviolet) ![Stars](https://img.shields.io/github/stars/puxuekai?style=flat-square&label=Stars&color=orange) ![Profile views](https://komarev.com/ghpvc/?username=puxuekai&style=flat-square&color=brightgreen)
 
 ---
 
